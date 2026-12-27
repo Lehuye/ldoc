@@ -1,0 +1,9 @@
+public/
+resources/_gen/
+.hugo_build.lock
+.DS_Store
+node_modules/
+
+# themes 是指向共享主题仓 /Volumes/About/themes 的绝对路径软链，
+# 不能提交进 ldoc（他人 clone 后绝对路径失效）；主题走独立的 lehuye/themes 仓。
+/themes

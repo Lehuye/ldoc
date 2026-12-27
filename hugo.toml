@@ -1,0 +1,86 @@
+baseURL = "http://localhost:1314/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "lehuye 操作文档"
+theme = "doc"
+
+enableRobotsTXT = true
+enableEmoji = false
+pygmentsUseClasses = true
+pygmentsCodeFences = true
+
+[params]
+  slogan = "会员与黄金会员使用手册"
+  description = "lehuye 操作文档：面向注册会员与黄金会员，讲解账号登录、会员开通与兑换、lein 余额、个人中心、项目与订单、媒体库、金融、机器人及云端同步等功能的使用方法。"
+  keywords = ["lehuye", "乐乎也", "会员", "黄金会员", "操作文档", "使用手册", "lein", "激活码"]
+  author = "Lehuye"
+  # 文档右上角「打开工作台」与页脚链接，指向本地 lehuye 前端（npm run dev，端口 5173）
+  appURL = "http://localhost:5173"
+  docsSection = "docs"
+  mainSections = ["docs"]
+  comments = false
+  analyticsScript = ""
+
+[params.brand]
+  name = "lehuye"
+  mark = "L"
+  sub = "会员操作文档"
+  appButtonText = "打开 Lehuye"
+  footerDesc = "Lehuye 本地创作与效率工作台 · 会员 / 黄金会员功能操作手册。本文档随产品迭代，部分界面与文案以当前实际版本为准；会员权益以账号实际下发与后台配置为准。"
+  footerVersion = "文档版本 v0.1（草稿）"
+  copyrightName = "lehuye"
+
+[params.home]
+  eyebrow = "LEHUYE · 会员操作手册"
+  title = "用好你的<br />Lehuye 会员"
+  desc = "本手册只覆盖<strong>注册会员</strong>与<strong>黄金会员</strong>可使用的功能：账号与会员开通、lein 与激活码、个人中心与云端同步、项目与订单，以及媒体库、金融、机器人等黄金会员专属能力。"
+  startText = "从文档总览开始"
+  startURL = "/docs/"
+  browseText = "浏览全部章节"
+  browseURL = "/docs/"
+  points = ["会员开通与续费", "lein 与激活码", "个人中心与同步", "黄金专属功能"]
+  sectionTitle = "文档章节"
+  sectionSub = "按会员使用顺序组织：先开通并查看权益，再使用个人中心、项目中心与黄金专属功能。"
+  featuresTitle = "会员与黄金会员能做什么"
+
+[[params.home.features]]
+  icon = "member"
+  title = "账号与会员"
+  desc = "注册登录、查看会员卡状态与到期时间，用 lein 余额或激活码开通、续费黄金会员。"
+
+[[params.home.features]]
+  icon = "sync"
+  title = "云端同步"
+  desc = "黄金会员可使用云端同步，换一台设备登录后，偏好与最近使用自动跟随。"
+
+[[params.home.features]]
+  icon = "shield"
+  title = "黄金专属能力"
+  desc = "高清导出、去水印、高级节点、更大的知识库与媒体额度，以及媒体库、金融、机器人。"
+
+[[params.home.features]]
+  icon = "billing"
+  title = "lein 与订单"
+  desc = "lein 余额、赠送与充值余额的扣款顺序、项目与订单查询，在个人中心与项目中心完成。"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "github-dark"
+    lineNos = false
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[[menus.main]]
+  name = "首页"
+  url = "/"
+  weight = 1
+
+[[menus.main]]
+  name = "文档总览"
+  url = "/docs/"
+  weight = 2
